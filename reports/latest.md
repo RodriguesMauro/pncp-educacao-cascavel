@@ -1,6 +1,6 @@
-# Monitor Sagres — 23/11/2026 19:25 (Brasília)
+# Monitor Sagres — 11/12/2026 01:06 (Brasília)
 
-UFs: PR · candidatos: 11 · novos: 9 · alterados: 0 · atas CIEDEPAR: 39
+UFs: PR · candidatos: 12 · novos: 9 · alterados: 2 · atas CIEDEPAR: 37
 
 ## Vigilância CIEDEPAR — Pregão Eletrônico 006/2026
 
@@ -9,11 +9,9 @@ UFs: PR · candidatos: 11 · novos: 9 · alterados: 0 · atas CIEDEPAR: 39
 
 ## Consórcios vigiados
 
-- **CISNORPI** · Pregão - Eletrônico nº 36/2026 · situação **Divulgada no PNCP** · propostas até 08/10/2026 08:30 · atualizado em 22/09/2026 09:58 · https://pncp.gov.br/app/editais/00476612000155/2026/172
+- **CISNORPI** · Pregão - Eletrônico nº 1/2026 · situação **Divulgada no PNCP** · propostas até 24/02/2026 08:30 · atualizado em 02/12/2026 15:36 · https://pncp.gov.br/app/editais/00476612000155/2026/232
 
 - 📜 Ata CIEDEPAR: CONTRATAÇÃO DE EMPRESA ESPECIALIZADA EM EXECUÇÃO DE OBRAS DE INFRAESTRUTURA PARA OS ENTES DA FEDERAÇÃO CONSORCIADOS, COOPERADOS OU REFERENDADOS AO CISNORPI, ÓRGÃOS E ENTIDADES DA ADMINISTRAÇÃO DIRETA E INDIRETA, NA CONDIÇÃO DE ÓRGÃO PARTICIPANTE DESTA LICITAÇÃO DE ACORDO COM O TERMO DE REFERÊNCIA E COM OS QUANTITATIVOS ESTIMADOS, DURANTE O PRAZO DE VALIDADE DA ATA DE REGISTRO DE PREÇOS.  · vigência até 27/05/2027 00:00
-- 📜 Ata CIEDEPAR:  Contratação de empresa especializada na prestação de serviços gráficos, mediante sistema de registro de preços, destinados ao 
-atendimento das demandas do Consórcio Público Intermunicipal de Saúde do Norte Pioneiro – CISNORPI e suas unidades vinculadas, pelo período de 12 (doze) meses. · vigência até 28/08/2026 00:00
 - 📜 Ata CIEDEPAR: Registro de Preços na forma de Licitação Compartilhada para eventual e futura aquisição de conjuntos de robótica educacional no formato de construção maker e no formato de encaixe que envolvam a construção, mecanização, programação e automação de protótipos para atender aos estudantes dos municípios consorciados ao CISNORPI, visando na resolução problemas sociais, econômicos e ambientais. · vigência até 15/10/2026 00:00
 - 📜 Ata CIEDEPAR: Contratação de empresa para fornecimento de material hospitalar, mediante sistema de registro de preços, a fim de atender às necessidades do Consórcio Público Intermunicipal de Saúde do Norte Pioneiro – CISNORPI e suas unidades. · vigência até 13/10/2026 00:00
 - 📜 Ata CIEDEPAR: Registro de Preços na modalidade Pregão Eletrônico para futura Contratação de Equipamentos Agrícolas (Colhedora de forragens e Enxada Rotativa), em atendimento as necessidades dos 22 municípios consorciados. · vigência até 10/11/2026 00:00
@@ -25,7 +23,6 @@ DOS ÓRGÃOS OU ENTIDADES DOS ENTES CONSORCIADOS, EM ATENDIMENTO AS NECESSIDADES
 - 📜 Ata CIEDEPAR: REGISTRO DE PREÇOS, NA MODALIDADE PREGÃO ELETRÔNICO, OBJETIVANDO A AQUISIÇÃO DE MÓVEIS E BENS PERMANENTES, PARA USO DOS ÓRGÃOS OU ENTIDADES DOS ENTES CONSORCIADOS, EM ATENDIMENTO AS NECESSIDADES DOS 22 MUNICÍPIOS. · vigência até 20/01/2027 00:00
 - 📜 Ata CIEDEPAR: Registro de preços para a aquisição de materiais odontológicos, a fim de atender às necessidades do Centro Regional de Especialidades Odontológicas do Consórcio Público Intermunicipal de Saúde do Norte Pioneiro - CISNORPI, pelo período de 12 (doze) meses.  · vigência até 23/01/2027 00:00
 - 📜 Ata CIEDEPAR: Registro de Preços na modalidade Pregão Eletrônico para futura contratação de fornecimento, instalação, manutenção e retirada de iluminação e estruturas decorativas para os festejos natalinos nos municípios consorciados ao CISNORPI. · vigência até 11/11/2027 00:00
-- 📜 Ata CIEDEPAR: REGISTRO DE PREÇOS, PARA FUTURA E EVENTUAL CONTRATAÇÃO DE EMPRESA ESPECIALIZADA NO FORNECIMENTO E INSTALAÇÃO DO SISTEMA DE PISO EM POLIPROPILENO, DOS ÓRGÃOS E ENTIDADES DOS ENTES DA FEDERAÇÃO CONSORCIADOS AO CISNORPI. · vigência até 18/12/2026 00:00
 - 📜 Ata CIEDEPAR: REGISTRO DE PREÇOS, NA MODALIDADE PREGÃO ELETRÔNICO, OBJETIVANDO A AQUISIÇÃO DE MATERIAL DE LIMPEZA, HIGIENE e DESCARTÁVEIS, PARA USO DOS ÓRGÃOS OU ENTIDADES DOS ENTES CONSORCIADOS, EM ATENDIMENTO AS NECESSIDADES DOS 22 MUNICÍPIOS. · vigência até 30/01/2027 00:00
 - 📜 Ata CIEDEPAR: CONTRATAÇÃO DE EMPRESA ESPECIALIZADA NA FABRICAÇÃO E FORNECIMENTO DE ITENS PARA PADRONIZAÇÃO DE INDUMENTARIA (UNIFORMES ESCOLARES),  VISANDO ATENDER AS NECESSIDADES DAS DIVERSAS SECRETARIAS DOS MUNICÍPIOS CONSORCIADOS DO CONSÓRCIO PÚBLICO INTERMUNICIPAL DE SAÚDE DO NORTE PIONEIRO – CISNORPI · vigência até 18/02/2027 00:00
 - 📜 Ata CIEDEPAR: CONTRATAÇÃO DE EMPRESA ESPECIALIZADA NA FABRICAÇÃO E FORNECIMENTO DE ITENS PARA PADRONIZAÇÃO DE INDUMENTARIA (UNIFORMES ESCOLARES),  VISANDO ATENDER AS NECESSIDADES DAS DIVERSAS SECRETARIAS DOS MUNICÍPIOS CONSORCIADOS DO CONSÓRCIO PÚBLICO INTERMUNICIPAL DE SAÚDE DO NORTE PIONEIRO – CISNORPI · vigência até 19/02/2027 00:00
@@ -51,28 +48,19 @@ DOS ÓRGÃOS OU ENTIDADES DOS ENTES CONSORCIADOS, EM ATENDIMENTO AS NECESSIDADES
 - 📜 Ata CIEDEPAR: CONTRATAÇÃO DE EMPRESA ESPECIALIZADA NA FABRICAÇÃO E FORNECIMENTO DE ITENS PARA PADRONIZAÇÃO DE INDUMENTARIA (UNIFORMES ESCOLARES),  VISANDO ATENDER AS NECESSIDADES DAS DIVERSAS SECRETARIAS DOS MUNICÍPIOS CONSORCIADOS DO CONSÓRCIO PÚBLICO INTERMUNICIPAL DE SAÚDE DO NORTE PIONEIRO – CISNORPI · vigência até 27/09/2027 00:00
 - 📜 Ata CIEDEPAR: REGISTRO DE PREÇOS, PARA FUTURA E EVENTUAL AQUISIÇÃO DE ITENS DE MATERIAL DE ESCRITÓRIO E DE PAPELARIA, EM ATENDIMENTO AS NECESSIDADES DOS 22 MUNICÍPIOS CONSORCIADOS AO CISNORPI. · vigência até 30/09/2027 00:00
 - 📜 Ata CIEDEPAR: REGISTRO DE PREÇOS, PARA FUTURA E EVENTUAL AQUISIÇÃO DE ITENS DE MATERIAL DE ESCRITÓRIO E DE PAPELARIA, EM ATENDIMENTO AS NECESSIDADES DOS 22 MUNICÍPIOS CONSORCIADOS AO CISNORPI. · vigência até 15/10/2027 00:00
-- 📜 Ata CIEDEPAR: Registro de Preços na forma de Licitação Compartilhada para eventual e futura aquisição de conjuntos de robótica educacional no formato de construção maker e no formato de encaixe que envolvam a construção, mecanização, programação e automação de protótipos para atender aos estudantes dos municípios consorciados ao CISNORPI, visando na resolução problemas sociais, econômicos e ambientais. · vigência até 11/11/2027 00:00
+- 📜 Ata CIEDEPAR: REGISTRO DE PREÇOS, NA MODALIDADE PREGÃO ELETRÔNICO, OBJETIVANDO A AQUISIÇÃO DE KITS NATALINOS, PARA USO
+DOS ÓRGÃOS OU ENTIDADES DOS ENTES CONSORCIADOS, EM ATENDIMENTO AS NECESSIDADES DOS 22 MUNICÍPIOS. · vigência até 10/12/2027 00:00
 
 ## Oportunidades
 
-### 🔴 Aberta · aderência forte — MUNICIPIO DE ARAUCARIA (Araucária/PR)
-- **Objeto:** Contratação de plataforma integrada de gestão pública digital, destinada à automação e controle dos processos administrativos, orçamentários, financeiros, de pessoal, tributários e de transparência, com infraestrutura em nuvem, licenciamento de uso, serviços de implantação, suporte técnico, capacitação de usuários e manutenção evolutiva, visando à eficiência administrativa e à conformidade com o Decreto nº 39.132/2023 e a Lei nº 14.133/2021, nos termos estabelecidos no Edital e seus Anexos.
-- **Modalidade:** Pregão - Eletrônico · nº 47/2026 · SRP (ata de registro de preços)
-- **Situação:** Divulgada no PNCP · atualizado em 10/11/2026 14:37
-- **Propostas:** 11/11/2026 09:00 → 30/11/2026 08:59  ✅ ABERTAS
-- **Valor estimado:** R$ 53.632.711,82
-- **Casou com:** plataforma integrada de gestao
-- **PNCP:** https://pncp.gov.br/app/editais/76105535000199/2026/374
-- **Sistema de origem:** https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=92553205000472026
-
-### 🔴 Aberta · aderência forte — MUNICIPIO DE ARAUCARIA (Araucária/PR)
-- **Objeto:** : Contratação de plataforma integrada de gestão pública digital, destinada à automação e controle dos processos administrativos, orçamentários, financeiros, de pessoal, tributários e de transparência, com infraestrutura em nuvem, licenciamento de uso, serviços de implantação, suporte técnico, capacitação de usuários e manutenção evolutiva, visando à eficiência administrativa e à conformidade com o Decreto nº 39.132/2023 e a Lei nº 14.133/2021
-- **Modalidade:** Pregão - Eletrônico · nº PCE 73/2026 · SRP (ata de registro de preços)
-- **Situação:** Divulgada no PNCP · atualizado em 11/11/2026 15:24
-- **Propostas:** 11/11/2026 09:00 → 30/11/2026 08:59  ✅ ABERTAS
-- **Valor estimado:** R$ 53.632.711,82
-- **Casou com:** plataforma integrada de gestao
-- **PNCP:** https://pncp.gov.br/app/editais/76105535000199/2026/376
+### 🔴 Aberta · aderência forte — MUNICIPIO DE MATELANDIA (Matelândia/PR)
+- **Objeto:** AQUISIÇÃO DE “SISTEMA DE ENSINO”, COMPOSTO POR MATERIAIS DIDÁTICOS E PEDAGÓGICOS IMPRESSOS PARA ESTUDANTES E PROFESSORES, ASSESSORIA PEDAGÓGICA PRESENCIAL E/OU A DISTÂNCIA, PLATAFORMA EDUCACIONAL E SISTEMA DE AVALIAÇÃO PARA AS ESCOLAS MUNICIPAIS DA REDE PÚBLICA MUNICIPAL DE ENSINO, PARA O ANO LETIVO DE 2027, EM ATENDIMENTO A SECRETARIA MUNICIPAL DE EDUCAÇÃO E CULTURA.
+- **Modalidade:** Pregão - Eletrônico · nº 71/2026
+- **Situação:** Divulgada no PNCP · atualizado em 04/12/2026 10:49
+- **Propostas:** 04/12/2026 17:30 → 18/12/2026 08:00  ✅ ABERTAS
+- **Valor estimado:** R$ 956.929,25
+- **Casou com:** plataforma educacional
+- **PNCP:** https://pncp.gov.br/app/editais/76206465000165/2026/186
 
 ### 🔴 Aberta · aderência forte — SECRETARIA DE ESTADO DA EDUCACAO E DO ESPORTE (Curitiba/PR)
 - **Objeto:** Credenciamento para contratação por resultado de edital de credenciamento, pessoas jurídicas de direito privado especializadas na prestação de serviços de gestão educacional e implementação de ações e estratégias que contribuam para melhorar o processo de ensino e aprendizagem dos alunos das instituições de ensino estaduais, autorizados pela Secretaria de Estado da Educação do Paraná - SEED.
@@ -83,78 +71,97 @@ DOS ÓRGÃOS OU ENTIDADES DOS ENTES CONSORCIADOS, EM ATENDIMENTO AS NECESSIDADES
 - **Casou com:** gestao educacional
 - **PNCP:** https://pncp.gov.br/app/editais/76416965000121/2025/1
 
-### 🟠 Consórcio — CONSORCIO PUBLICO INTERMUNICIPAL DE SAUDE DO NORTE PIONEIRO (Jacarezinho/PR)
-- **Objeto:** Registro de Preços de empresa especializada para o fornecimento de licença de uso de sistema informatizado de Gestão Educacional e Plataforma Educacional, compreendendo a disponibilização da solução tecnológica, os serviços de instalação, implantação, treinamento, manutenção e suporte técnico continuado, a serem executados por equipe qualificada na área educacional, destinados ao atendimento das demandas administrativas, operacionais e pedagógicas da Secretaria Municipal de Educação, em atendimento as necessidades dos 22 municípios consorciados ao CISNORPI.
-- **Modalidade:** Pregão - Eletrônico · nº 36/2026 · SRP (ata de registro de preços)
-- **Situação:** Divulgada no PNCP · atualizado em 22/09/2026 09:58
-- **Propostas:** 22/09/2026 13:00 → 08/10/2026 08:30
-- **Valor estimado:** R$ 5.725.964,00
-- **Casou com:** gestao educacional, plataforma educacional
-- **PNCP:** https://pncp.gov.br/app/editais/00476612000155/2026/172
-
-### 🟠 Consórcio — CONSORCIO PUBLICO INTERMUNICIPAL DE SAUDE DO NORTE PIONEIRO (Jacarezinho/PR)
-- **Objeto:** DISPENSA ELETRÔNICA PARA AQUISIÇÃO DE EMPRESA ESPECIALIZADA NA PRESTAÇÃO DE SERVIÇOS DE MANUTENÇÃO PREVENTIVA, COM REALIZAÇÃO DE CALIBRAGEM, E MANUTENÇÃO CORRETIVA DOS EQUIPAMENTOS DE ELETROTERMOFOTOTERAPIA UTILIZADOS PELA CLÍNICA DE FISIOTERAPIA E REABILITAÇÃO PROFESSOR ALFREDO FRANCO AYUB
-- **Modalidade:** Dispensa · nº 31/2026
-- **Situação:** Divulgada no PNCP · atualizado em 16/11/2026 10:20
-- **Propostas:** 16/11/2026 08:00 → 26/11/2026 08:30  ✅ ABERTAS
-- **Valor estimado:** R$ 68.480,78
+### 🟠 Consórcio — CONSORCIO INTERMUNICIPAL PIQUIRI (Nova Aurora/PR)
+- **Objeto:** REGISTRO DE PREÇOS PARA EVENTUAL AQUISIÇÃO DE SOLUÇÕES EDUCACIONAIS DESTINADAS A ALUNOS E PROFESSORES
+- **Modalidade:** Pregão - Eletrônico · nº 05/2026 · SRP (ata de registro de preços)
+- **Situação:** Divulgada no PNCP · atualizado em 27/11/2026 09:46
+- **Propostas:** 30/11/2026 17:00 → 11/12/2026 08:15  ✅ ABERTAS
+- **Valor estimado:** R$ 34.203.274,08
 - **Casou com:** vigilância de consórcio
-- **PNCP:** https://pncp.gov.br/app/editais/00476612000155/2026/228
+- **PNCP:** https://pncp.gov.br/app/editais/13401522000147/2026/5
+- **Sistema de origem:** https://bllcompras.com/Process/ProcessView?param1=[gkz]HGDmKMG3y0o7MJvDXf8CXY_WyKG73UBxoKdBMRNZyDcksnGJGgTmBXZivAXM/2dmnS6s3qpkAQTHhmk8S_g8f4kNpZcv5k2iBvffZ41hvvc=
+
+### 🟠 Consórcio — CONSORCIO CONDESCOM - CONSORCIO INTERMUNICIPAL PARA O DESENVOLVIMENTO DOS MUNICIPIOS DA REGIAO DE CAMPO MOURAO (Campo Mourão/PR)
+- **Objeto:** REGISTRO DE PREÇOS VISANDO A AQUISIÇÃO DE SOLUÇÕES EDUCACIONAIS, SOB DEMANDA, PARA SUPRIR AS NECESSIDADES DA REDE PÚBLICA DE ENSINO DOS MUNICÍPIOS QUE INTEGRAM O CONSORCIO INTERMUNICIPAL PARA O DESENVOLVIMENTO DOS MUNICÍPIOS DA REGIÃO DE CAMPO MOURÃO
+- **Modalidade:** Pregão - Eletrônico · nº 16/2026 · SRP (ata de registro de preços)
+- **Situação:** Divulgada no PNCP · atualizado em 02/12/2026 16:21
+- **Propostas:** 01/12/2026 17:00 → 15/12/2026 08:15  ✅ ABERTAS
+- **Valor estimado:** R$ 140.488.216,83
+- **Casou com:** vigilância de consórcio
+- **PNCP:** https://pncp.gov.br/app/editais/13133982000131/2026/18
+- **Sistema de origem:** https://bllcompras.com/Process/ProcessView?param1=[gkz]C8uenoHYAmfLveXhODwDmLFV3CExj5TPdhbVY4rNilCOQJTVILgoR4hrkK0Eyyy_zV2GF2e4agfMewY1kzjMFCSSVwq3TPG6fjfPgSgNodU=
 
 ### 🟠 Consórcio — CIEDEPAR - CONSORCIO INTERMUNICIPAL DE EDUCACAO E ENSINO DO PARANA (Curitiba/PR)
 - **Objeto:** Aquisição de vestuário padronizado de uso escolar, meias escolares e calçados padronizados, destinados ao atendimento dos alunos das redes públicas de ensino dos municípios consorciados ao CIEDEPAR, observando critérios de qualidade, durabilidade, conforto, segurança e adequação ao uso contínuo em ambiente educacional, visando atender às necessidades desta instituição e dos municípios consorciados
 - **Modalidade:** Pregão - Eletrônico · nº 5/2026 · SRP (ata de registro de preços)
-- **Situação:** Divulgada no PNCP · atualizado em 12/11/2026 13:59
-- **Propostas:** 12/11/2026 08:30 → 26/11/2026 09:00  ✅ ABERTAS
+- **Situação:** Divulgada no PNCP · atualizado em 03/12/2026 17:54
+- **Propostas:** 12/11/2026 08:30 → 16/12/2026 09:00  ✅ ABERTAS
 - **Valor estimado:** R$ 152.901.790,00
 - **Casou com:** vigilância de consórcio
 - **PNCP:** https://pncp.gov.br/app/editais/37584276000174/2026/10
+
+### 🟠 Consórcio — CIEDEPAR - CONSORCIO INTERMUNICIPAL DE EDUCACAO E ENSINO DO PARANA (Curitiba/PR)
+- **Objeto:** Registro de preços para futura e eventual aquisição de equipamentos de informática e afins, destinados às gestões municipais, inclusive às redes públicas municipais de ensino dos municípios usuários da Ata de Registro de Preços do CIEDEPAR, conforme as especificações, os quantitativos e as condições estabelecidas no Termo de Referência e em seus anexos.
+- **Modalidade:** Pregão - Eletrônico · nº 8/2026 · SRP (ata de registro de preços)
+- **Situação:** Divulgada no PNCP · atualizado em 06/12/2026 09:41
+- **Propostas:** 18/12/2026 08:00 → 18/12/2026 08:30  ✅ ABERTAS
+- **Valor estimado:** R$ 22.097.996,00
+- **Casou com:** vigilância de consórcio
+- **PNCP:** https://pncp.gov.br/app/editais/37584276000174/2026/14
 
 ### 🟡 Aberta · aderência média — MUNICIPIO DE PORTO RICO (Porto Rico/PR)
 - **Objeto:** AQUISIÇÃO  DE SOLUÇÕES DE INFRAESTRUTURA DE SUPORTE POSTURAL E FÍSICO CORPORATIVO, PLATAFORMAS ERGONÔMICAS DE ASSENTO INDIVIDUAL E COLETIVO, SUPERFÍCIES FUNCIONAIS (LINEARES, ANGULARES, CIRCULARES E BIPARTIDAS) PARA POSTOS DE TRABALHO E REFEITÓRIOS, E MÓDULOS DE ARMAZENAMENTO, ARQUIVAMENTO TÉCNICO E EXPOSIÇÃO DE ALTA DENSIDADE, VISANDO EQUIPAR, PADRONIZAR E MODERNIZAR AS DEPENDÊNCIAS E REPARTIÇÕES DAS INSTITUIÇÕES DE ENSINO INTEGRADAS AO MUNICÍPIO DE
 PORTO RICO - PR.
 - **Modalidade:** Pregão - Eletrônico · nº 26/2026
-- **Situação:** Divulgada no PNCP · atualizado em 09/11/2026 13:17
-- **Propostas:** 09/11/2026 17:00 → 25/11/2026 08:00  ✅ ABERTAS
+- **Situação:** Divulgada no PNCP · atualizado em 26/11/2026 13:28
+- **Propostas:** 26/11/2026 17:00 → 11/12/2026 08:00  ✅ ABERTAS
 - **Valor estimado:** R$ 1.215.746,00
 - **Casou com:** plataforma, ensino
 - **PNCP:** https://pncp.gov.br/app/editais/75461970000193/2026/100
 
-### 🟡 Aberta · aderência média — MUNICIPIO DE CASCAVEL (Cascavel/PR)
-- **Objeto:** CONTRATAÇÃO DE EMPRESA PARA PRESTAÇÃO DE SERVIÇOS TÉCNICOS ESPECIALIZADOS NA ÁREA DE INFORMÁTICA PARA LICENÇA DE USO DE SOFTWARES PARA GESTÃO PÚBLICA EDUCACIONAL DA SECRETARIA MUNICIPAL DE EDUCAÇÃO E SUAS UNIDADE ESCOLARES.
-- **Modalidade:** Pregão - Eletrônico · nº 113/2026
-- **Situação:** Divulgada no PNCP · atualizado em 10/11/2026 10:20
-- **Propostas:** 11/11/2026 09:00 → 27/11/2026 08:59  ✅ ABERTAS
-- **Valor estimado:** R$ 221.330,34
-- **Casou com:** software, licenca de uso, educac, escola
-- **PNCP:** https://pncp.gov.br/app/editais/76208867000107/2026/651
-- **Sistema de origem:** https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=98749305001132026
+### 🟡 Aberta · aderência média — MUNICIPIO DE VITORINO (Vitorino/PR)
+- **Objeto:** CONTRATAÇÃO DE SOLUÇÃO TECNOLÓGICA DE CONTROLE DE ACESSO E FREQUÊNCIA ESCOLAR COM VALIDAÇÃO BIOMÉTRICA PARA ATENDIMENTO DAS 05 (CINCO) UNIDADES ESCOLARES DA REDE MUNICIPAL
+- **Modalidade:** Pregão - Eletrônico · nº 59/2026
+- **Situação:** Divulgada no PNCP · atualizado em 09/12/2026 16:48
+- **Propostas:** 09/12/2026 17:00 → 23/12/2026 07:00  ✅ ABERTAS
+- **Valor estimado:** R$ 285.589,26
+- **Casou com:** solucao tecnologica, escola, escolar
+- **PNCP:** https://pncp.gov.br/app/editais/76995463000100/2026/90
+- **Sistema de origem:** https://bllcompras.com/Process/ProcessView?param1=[gkz]oHaPcMK6ElRO0mnaO1ywW_v6zdwU94F0RcdaDylZi1tJ0arg2UQEFsuMeRCR2axbgw_EhmC5vctrD_y9aKCRKO0IjjoZft5iYlzhHyPbZ1k=
 
-### 🟡 Aberta · aderência média — MUNICIPIO DE MANDAGUARI (Mandaguari/PR)
-- **Objeto:** CONTRATAÇÃO DE EMPRESA ESPECIALIZADA, NA CONDIÇÃO DE AGENTE DE INTEGRAÇÃO, PARA PRESTAÇÃO DE SERVIÇOS DE GESTÃO ADMINISTRATIVA, TÉCNICA, FINANCEIRA E DOCUMENTAL DO PROGRAMA DE ESTÁGIO OBRIGATÓRIO E NÃO OBRIGATÓRIO DA PREFEITURA DO MUNICÍPIO DE MANDAGUARI, DESTINADO A ESTUDANTES REGULARMENTE MATRICULADOS E COM FREQUÊNCIA EFETIVA NO ENSINO MÉDIO, NA EDUCAÇÃO PROFISSIONAL E EM INSTITUIÇÕES DE EDUCAÇÃO SUPERIOR GRADUAÇÃO E PÓS-GRADUAÇÃO, PARA ATENDIMENTO DE TODAS AS SECRETARIAS MUNICIPAIS, CONFORME
-- **Modalidade:** Pregão - Eletrônico · nº 15/2026
-- **Situação:** Divulgada no PNCP · atualizado em 12/11/2026 08:12
-- **Propostas:** 12/11/2026 09:10 → 27/11/2026 09:00  ✅ ABERTAS
-- **Valor estimado:** R$ 2.446.089,00
+### ⚪ Aderência forte · fora do prazo — MUNICIPIO DE PATO BRANCO (Pato Branco/PR)
+- **Objeto:** Contratacao da empresa Editora FTD S.A. para o fornecimento e a implementacao do SIM Sistema de Ensino  destinado ao atendimento das necessidades pedagogicas da Rede Municipal de Ensino de Pato Branco  abrangendo materiais didatico pedagogicos para estudantes e professores  materiais complementares  livros de literatura  instrumentos de avaliacao  plataforma educacional  formacao continuada dos profissionais da educacao e consultoria assessoria pedagogica  em atendimento as necessidades da Secretaria de Educacao e Cultura.
+- **Modalidade:** Inexigibilidade · nº 57 | Processo 187/2026
+- **Situação:** Divulgada no PNCP · atualizado em 10/12/2026 10:42
+- **Propostas:** n/d → n/d
+- **Valor estimado:** R$ 4.651.180,00
+- **Casou com:** plataforma educacional
+- **PNCP:** https://pncp.gov.br/app/editais/76995448000154/2026/206
+- **Sistema de origem:**  
+
+### ⚪ Acompanhamento — CONSORCIO PUBLICO INTERMUNICIPAL DE SAUDE DO NORTE PIONEIRO (Jacarezinho/PR)
+- **Objeto:** Registro de preços com fornecimento de materiais e mão de obra para futura e eventual contratação de serviços de engenharia não contínuos, Consistentes em pequenos reparos, manutenções, adaptações e correções em unidades da Secretaria de Educação e da Secretaria de Saúde, em diversos próprios públicos dos entes consorciados, referendados e não consorciados vinculados ao CISNORPI.
+- **Modalidade:** Pregão - Eletrônico · nº 1/2026 · SRP (ata de registro de preços)
+- **Situação:** Divulgada no PNCP · atualizado em 02/12/2026 15:36
+- **Propostas:** 04/02/2026 09:00 → 24/02/2026 08:30
+- **Valor estimado:** R$ 233.453.908,69
+- **Casou com:** vigilância de consórcio
+- **PNCP:** https://pncp.gov.br/app/editais/00476612000155/2026/232
+
+### ⚪ Acompanhamento — MUNICIPIO DE ALTO PIQUIRI (Alto Piquiri/PR)
+- **Objeto:** Contratação de empresa especializada para prestação de serviços de assessoria, consultoria, orientação técnica, capacitação, oficinas presenciais e remotas e acompanhamento das obrigações junto ao Sistema de Informações sobre Orçamentos Públicos em Saúde (SIOPS), Sistema de Informações sobre Orçamentos Públicos em Educação (SIOPE), o Sistema de Informações Contábeis e Fiscais do Setor Público Brasileiro (SICONFI), incluindo a Matriz de Saldos Contábeis (MSC) e as declarações pertinentes, e o Sistema de Análise da Dívida Pública, Operações de Crédito e Garantias da União (SADIPEM).
+- **Modalidade:** Dispensa · nº 49/2026
+- **Situação:** Divulgada no PNCP · atualizado em 09/12/2026 10:30
+- **Propostas:** n/d → n/d
+- **Valor estimado:** R$ 65.400,00
+- **Casou com:** sistema de informac, educac
+- **PNCP:** https://pncp.gov.br/app/editais/76247352000108/2026/126
+
+### ⚪ Acompanhamento — MUNICIPIO DE BALSA NOVA (Balsa Nova/PR)
+- **Objeto:** Aquisição de 14 (quatorze) Plataformas de Interação Digital (Mesas Digitais Interativas), por meio de adesão à Ata de Registro de Preços nº 09/2025, decorrente do Pregão Eletrônico nº 006/2025, gerenciada pelo Consórcio Intermunicipal Multifinalitário de Minas Gerais – COMGRANBEL, para atender às necessidades das instituições de ensino da Rede Municipal de Educação de Balsa Nova/PR.
+- **Modalidade:** Inexigibilidade · nº 121/2026
+- **Situação:** Divulgada no PNCP · atualizado em 08/12/2026 11:28
+- **Propostas:** n/d → n/d
+- **Valor estimado:** R$ 516.600,00
 - **Casou com:** plataforma, educac, ensino
-- **PNCP:** https://pncp.gov.br/app/editais/76285345000109/2026/200
-- **Sistema de origem:** https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=98767705000152026
-
-### 🟡 Aberta · aderência média — MUNICIPIO DE CASCAVEL (Cascavel/PR)
-- **Objeto:** CONTRATAÇÃO DE EMPRESA PARA PRESTAÇÃO DE SERVIÇOS TÉCNICOS ESPECIALIZADOS NA ÁREA DE INFORMÁTICA PARA LICENÇA DE USO DE SOFTWARES PARA GESTÃO PÚBLICA EDUCACIONAL DA SECRETARIA MUNICIPAL DE EDUCAÇÃO E SUAS UNIDADE ESCOLARES.
-- **Modalidade:** Pregão - Eletrônico · nº PCE 167/2026
-- **Situação:** Divulgada no PNCP · atualizado em 11/11/2026 12:55
-- **Propostas:** 11/11/2026 09:00 → 27/11/2026 09:00  ✅ ABERTAS
-- **Valor estimado:** R$ 221.330,34
-- **Casou com:** software, licenca de uso, educac, escola
-- **PNCP:** https://pncp.gov.br/app/editais/76208867000107/2026/653
-
-### 🟡 Aberta · aderência média — MUNICIPIO DE BELA VISTA DO PARAISO (Bela Vista do Paraíso/PR)
-- **Objeto:** Registro de preços para contratação de empresa na prestação de serviços de decoração para eventos promovidos pelos Departamentos Municipais de Saúde, Educação, Cultura e Esporte e Assistência Social do Município de Bela Vista do Paraíso–PR.
-- **Modalidade:** Pregão - Eletrônico · nº 29/2026 · SRP (ata de registro de preços)
-- **Situação:** Divulgada no PNCP · atualizado em 12/11/2026 13:33
-- **Propostas:** 13/11/2026 08:00 → 01/12/2026 09:00  ✅ ABERTAS
-- **Valor estimado:** R$ 49.200,00
-- **Casou com:** plataforma, educac
-- **PNCP:** https://pncp.gov.br/app/editais/76245067000158/2026/59
-- **Sistema de origem:** https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=98745305000292026
+- **PNCP:** https://pncp.gov.br/app/editais/76105527000142/2026/261
