@@ -1,6 +1,6 @@
-# Monitor Sagres — 11/12/2026 01:06 (Brasília)
+# Monitor Sagres — 12/12/2026 00:55 (Brasília)
 
-UFs: PR · candidatos: 12 · novos: 9 · alterados: 2 · atas CIEDEPAR: 37
+UFs: PR · candidatos: 14 · novos: 5 · alterados: 0 · atas CIEDEPAR: 37
 
 ## Vigilância CIEDEPAR — Pregão Eletrônico 006/2026
 
@@ -71,16 +71,6 @@ DOS ÓRGÃOS OU ENTIDADES DOS ENTES CONSORCIADOS, EM ATENDIMENTO AS NECESSIDADES
 - **Casou com:** gestao educacional
 - **PNCP:** https://pncp.gov.br/app/editais/76416965000121/2025/1
 
-### 🟠 Consórcio — CONSORCIO INTERMUNICIPAL PIQUIRI (Nova Aurora/PR)
-- **Objeto:** REGISTRO DE PREÇOS PARA EVENTUAL AQUISIÇÃO DE SOLUÇÕES EDUCACIONAIS DESTINADAS A ALUNOS E PROFESSORES
-- **Modalidade:** Pregão - Eletrônico · nº 05/2026 · SRP (ata de registro de preços)
-- **Situação:** Divulgada no PNCP · atualizado em 27/11/2026 09:46
-- **Propostas:** 30/11/2026 17:00 → 11/12/2026 08:15  ✅ ABERTAS
-- **Valor estimado:** R$ 34.203.274,08
-- **Casou com:** vigilância de consórcio
-- **PNCP:** https://pncp.gov.br/app/editais/13401522000147/2026/5
-- **Sistema de origem:** https://bllcompras.com/Process/ProcessView?param1=[gkz]HGDmKMG3y0o7MJvDXf8CXY_WyKG73UBxoKdBMRNZyDcksnGJGgTmBXZivAXM/2dmnS6s3qpkAQTHhmk8S_g8f4kNpZcv5k2iBvffZ41hvvc=
-
 ### 🟠 Consórcio — CONSORCIO CONDESCOM - CONSORCIO INTERMUNICIPAL PARA O DESENVOLVIMENTO DOS MUNICIPIOS DA REGIAO DE CAMPO MOURAO (Campo Mourão/PR)
 - **Objeto:** REGISTRO DE PREÇOS VISANDO A AQUISIÇÃO DE SOLUÇÕES EDUCACIONAIS, SOB DEMANDA, PARA SUPRIR AS NECESSIDADES DA REDE PÚBLICA DE ENSINO DOS MUNICÍPIOS QUE INTEGRAM O CONSORCIO INTERMUNICIPAL PARA O DESENVOLVIMENTO DOS MUNICÍPIOS DA REGIÃO DE CAMPO MOURÃO
 - **Modalidade:** Pregão - Eletrônico · nº 16/2026 · SRP (ata de registro de preços)
@@ -109,15 +99,25 @@ DOS ÓRGÃOS OU ENTIDADES DOS ENTES CONSORCIADOS, EM ATENDIMENTO AS NECESSIDADES
 - **Casou com:** vigilância de consórcio
 - **PNCP:** https://pncp.gov.br/app/editais/37584276000174/2026/14
 
-### 🟡 Aberta · aderência média — MUNICIPIO DE PORTO RICO (Porto Rico/PR)
-- **Objeto:** AQUISIÇÃO  DE SOLUÇÕES DE INFRAESTRUTURA DE SUPORTE POSTURAL E FÍSICO CORPORATIVO, PLATAFORMAS ERGONÔMICAS DE ASSENTO INDIVIDUAL E COLETIVO, SUPERFÍCIES FUNCIONAIS (LINEARES, ANGULARES, CIRCULARES E BIPARTIDAS) PARA POSTOS DE TRABALHO E REFEITÓRIOS, E MÓDULOS DE ARMAZENAMENTO, ARQUIVAMENTO TÉCNICO E EXPOSIÇÃO DE ALTA DENSIDADE, VISANDO EQUIPAR, PADRONIZAR E MODERNIZAR AS DEPENDÊNCIAS E REPARTIÇÕES DAS INSTITUIÇÕES DE ENSINO INTEGRADAS AO MUNICÍPIO DE
-PORTO RICO - PR.
-- **Modalidade:** Pregão - Eletrônico · nº 26/2026
-- **Situação:** Divulgada no PNCP · atualizado em 26/11/2026 13:28
-- **Propostas:** 26/11/2026 17:00 → 11/12/2026 08:00  ✅ ABERTAS
-- **Valor estimado:** R$ 1.215.746,00
-- **Casou com:** plataforma, ensino
-- **PNCP:** https://pncp.gov.br/app/editais/75461970000193/2026/100
+### 🟠 Consórcio — CONSORCIO CONDESCOM - CONSORCIO INTERMUNICIPAL PARA O DESENVOLVIMENTO DOS MUNICIPIOS DA REGIAO DE CAMPO MOURAO (Campo Mourão/PR)
+- **Objeto:** REGISTRO DE PREÇOS PARA FUTURA E EVENTUAL AQUISIÇÃO DE PLAYGROUNDS, BRINQUEDOS E JOGOS PEDAGÓGICOS NECESSÁRIOS AO INTEGRAL FUNCIONAMENTO DAS ATIVIDADES FINALÍSTICAS DOS MUNICÍPIOS QUE INTEGRAM O CONDESCOM
+- **Modalidade:** Pregão - Eletrônico · nº 17/2026 · SRP (ata de registro de preços)
+- **Situação:** Divulgada no PNCP · atualizado em 11/12/2026 14:31
+- **Propostas:** 11/12/2026 17:00 → 28/12/2026 08:15  ✅ ABERTAS
+- **Valor estimado:** R$ 188.349.372,50
+- **Casou com:** vigilância de consórcio
+- **PNCP:** https://pncp.gov.br/app/editais/13133982000131/2026/19
+- **Sistema de origem:** https://bllcompras.com/Process/ProcessView?param1=[gkz]4oT9gx6nYeYGmP0B/up9FtXVgy6kWoU7/ZtVRh4rIF7vohcD7cj6emrbVEzoEBCgupTeYmgsZlZtsuwjAkiKzNpoB3AUpFobXXhQJ_XaKtI=
+
+### 🟠 Consórcio — CONSORCIO CONDESCOM - CONSORCIO INTERMUNICIPAL PARA O DESENVOLVIMENTO DOS MUNICIPIOS DA REGIAO DE CAMPO MOURAO (Campo Mourão/PR)
+- **Objeto:** REGISTRO DE PREÇOS PARA A AQUISIÇÃO FUTURA E EVENTUAL DE MATERIAIS ESCOLARES, RECURSOS PEDAGÓGICOS E MATERIAIS DE APOIO À INCLUSÃO, ORGANIZADOS EM ITENS PARA COMPOSIÇÃO DE KITS POR ETAPA DE ENSINO E DESTINADOS ÀS REDES MUNICIPAIS DE ENSINO DOS MUNICÍPIOS CONSORCIADOS AO CONDESCOM
+- **Modalidade:** Pregão - Eletrônico · nº 18/2026 · SRP (ata de registro de preços)
+- **Situação:** Divulgada no PNCP · atualizado em 11/12/2026 14:35
+- **Propostas:** 11/12/2026 17:00 → 28/12/2026 10:15  ✅ ABERTAS
+- **Valor estimado:** R$ 28.912.360,31
+- **Casou com:** vigilância de consórcio
+- **PNCP:** https://pncp.gov.br/app/editais/13133982000131/2026/20
+- **Sistema de origem:** https://bllcompras.com/Process/ProcessView?param1=[gkz]Un3Eg9WnQfZYeskhcgmQAiFppz/8YAI92Itc3wqF0eYfbBanuKU09JNZjtIAjp5rZA_UY5kq/wtmbWCWIzRNRSvEBB8Lmll6nDx3N70sAQk=
 
 ### 🟡 Aberta · aderência média — MUNICIPIO DE VITORINO (Vitorino/PR)
 - **Objeto:** CONTRATAÇÃO DE SOLUÇÃO TECNOLÓGICA DE CONTROLE DE ACESSO E FREQUÊNCIA ESCOLAR COM VALIDAÇÃO BIOMÉTRICA PARA ATENDIMENTO DAS 05 (CINCO) UNIDADES ESCOLARES DA REDE MUNICIPAL
@@ -128,6 +128,15 @@ PORTO RICO - PR.
 - **Casou com:** solucao tecnologica, escola, escolar
 - **PNCP:** https://pncp.gov.br/app/editais/76995463000100/2026/90
 - **Sistema de origem:** https://bllcompras.com/Process/ProcessView?param1=[gkz]oHaPcMK6ElRO0mnaO1ywW_v6zdwU94F0RcdaDylZi1tJ0arg2UQEFsuMeRCR2axbgw_EhmC5vctrD_y9aKCRKO0IjjoZft5iYlzhHyPbZ1k=
+
+### 🟡 Aberta · aderência média — MUNICIPIO DE GRANDES RIOS (Grandes Rios/PR)
+- **Objeto:** CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA A PRESTAÇÃO DE SERVIÇOS CONTÍNUOS DE LICENCIAMENTO DE USO DE SOLUÇÃO TECNOLÓGICA INTEGRADA DE GESTÃO PÚBLICA (ERP GOVERNAMENTAL), FORNECIDA NA MODALIDADE SAAS (SOFTWARE AS A SERVICE - 100% EM NUVEM), CONTEMPLANDO OS SERVIÇOS DE IMPLANTAÇÃO, MIGRAÇÃO DE DADOS, TREINAMENTO, SUPORTE TÉCNICO E MANUTENÇÃO EVOLUTIVA, PARA ATENDER DE FORMA UNIFICADA AS SECRETARIAS MUNICIPAIS DE SAÚDE, ASSISTÊNCIA SOCIAL E EDUCAÇÃO DA PREFEITURA MUNICIPAL DE GRANDES RIOS/PR.
+- **Modalidade:** Pregão - Eletrônico · nº 54/2026
+- **Situação:** Divulgada no PNCP · atualizado em 10/12/2026 16:52
+- **Propostas:** 11/12/2026 00:00 → 12/01/2027 08:59  ✅ ABERTAS
+- **Valor estimado:** R$ 241.380,21
+- **Casou com:** software, saas, educac
+- **PNCP:** https://pncp.gov.br/app/editais/75741348000139/2026/160
 
 ### ⚪ Aderência forte · fora do prazo — MUNICIPIO DE PATO BRANCO (Pato Branco/PR)
 - **Objeto:** Contratacao da empresa Editora FTD S.A. para o fornecimento e a implementacao do SIM Sistema de Ensino  destinado ao atendimento das necessidades pedagogicas da Rede Municipal de Ensino de Pato Branco  abrangendo materiais didatico pedagogicos para estudantes e professores  materiais complementares  livros de literatura  instrumentos de avaliacao  plataforma educacional  formacao continuada dos profissionais da educacao e consultoria assessoria pedagogica  em atendimento as necessidades da Secretaria de Educacao e Cultura.
@@ -157,11 +166,21 @@ PORTO RICO - PR.
 - **Casou com:** sistema de informac, educac
 - **PNCP:** https://pncp.gov.br/app/editais/76247352000108/2026/126
 
-### ⚪ Acompanhamento — MUNICIPIO DE BALSA NOVA (Balsa Nova/PR)
-- **Objeto:** Aquisição de 14 (quatorze) Plataformas de Interação Digital (Mesas Digitais Interativas), por meio de adesão à Ata de Registro de Preços nº 09/2025, decorrente do Pregão Eletrônico nº 006/2025, gerenciada pelo Consórcio Intermunicipal Multifinalitário de Minas Gerais – COMGRANBEL, para atender às necessidades das instituições de ensino da Rede Municipal de Educação de Balsa Nova/PR.
-- **Modalidade:** Inexigibilidade · nº 121/2026
-- **Situação:** Divulgada no PNCP · atualizado em 08/12/2026 11:28
+### ⚪ Acompanhamento — UNIVERSIDADE ESTADUAL DE MARINGA (Maringá/PR)
+- **Objeto:** Assinatura de Software PLAXIS 3D WorkSuite Acdemic Select Sub, PLAXIS 2D WorkSuite Academic Select Sub, Open Access License Subscription. Período de subscrição: 17/12/2026 a 16/12/2027.
+- **Modalidade:** Inexigibilidade · nº 302/2026
+- **Situação:** Divulgada no PNCP · atualizado em 10/12/2026 15:10
 - **Propostas:** n/d → n/d
-- **Valor estimado:** R$ 516.600,00
-- **Casou com:** plataforma, educac, ensino
-- **PNCP:** https://pncp.gov.br/app/editais/76105527000142/2026/261
+- **Valor estimado:** R$ 12.418,40
+- **Casou com:** software, academic
+- **PNCP:** https://pncp.gov.br/app/editais/79151312000156/2026/956
+
+### ⚪ Acompanhamento — UNIVERSIDADE ESTADUAL DE MARINGA (Maringá/PR)
+- **Objeto:** Aquisição de Assinatura de Software PLAXIS 3D WorkSuite Academic Select Sub e PLAXIS 2D WorkSuite Academic Select Sub e Open Access License Subscription
+- **Modalidade:** Inexigibilidade · nº 49190/2026
+- **Situação:** Divulgada no PNCP · atualizado em 11/12/2026 16:11
+- **Propostas:** n/d → n/d
+- **Valor estimado:** R$ 12.418,40
+- **Casou com:** software, academic
+- **PNCP:** https://pncp.gov.br/app/editais/79151312000156/2026/958
+- **Sistema de origem:** http://www.transparencia.pr.gov.br/
