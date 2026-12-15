@@ -1,6 +1,6 @@
-# Monitor Sagres — 12/12/2026 00:55 (Brasília)
+# Monitor Sagres — 15/12/2026 05:14 (Brasília)
 
-UFs: PR · candidatos: 14 · novos: 5 · alterados: 0 · atas CIEDEPAR: 37
+UFs: PR · candidatos: 11 · novos: 1 · alterados: 0 · atas CIEDEPAR: 37
 
 ## Vigilância CIEDEPAR — Pregão Eletrônico 006/2026
 
@@ -119,6 +119,15 @@ DOS ÓRGÃOS OU ENTIDADES DOS ENTES CONSORCIADOS, EM ATENDIMENTO AS NECESSIDADES
 - **PNCP:** https://pncp.gov.br/app/editais/13133982000131/2026/20
 - **Sistema de origem:** https://bllcompras.com/Process/ProcessView?param1=[gkz]Un3Eg9WnQfZYeskhcgmQAiFppz/8YAI92Itc3wqF0eYfbBanuKU09JNZjtIAjp5rZA_UY5kq/wtmbWCWIzRNRSvEBB8Lmll6nDx3N70sAQk=
 
+### 🟠 Consórcio — CIEDEPAR - CONSORCIO INTERMUNICIPAL DE EDUCACAO E ENSINO DO PARANA (Curitiba/PR)
+- **Objeto:** Registro de preços para futura e eventual aquisição de kits de materiais escolares e de conjuntos de estojo e mochila, destinados às redes públicas municipais de educação dos municípios consorciados ao CIEDEPAR, conforme as especificações, os quantitativos e as condições estabelecidas no Termo de Referência (Anexo II) e no Estudo Técnico Preliminar (Anexo I).
+- **Modalidade:** Pregão - Eletrônico · nº 9/2026 · SRP (ata de registro de preços)
+- **Situação:** Divulgada no PNCP · atualizado em 12/12/2026 11:38
+- **Propostas:** 14/12/2026 08:00 → 29/12/2026 08:00  ✅ ABERTAS
+- **Valor estimado:** R$ 45.696.850,00
+- **Casou com:** vigilância de consórcio
+- **PNCP:** https://pncp.gov.br/app/editais/37584276000174/2026/15
+
 ### 🟡 Aberta · aderência média — MUNICIPIO DE VITORINO (Vitorino/PR)
 - **Objeto:** CONTRATAÇÃO DE SOLUÇÃO TECNOLÓGICA DE CONTROLE DE ACESSO E FREQUÊNCIA ESCOLAR COM VALIDAÇÃO BIOMÉTRICA PARA ATENDIMENTO DAS 05 (CINCO) UNIDADES ESCOLARES DA REDE MUNICIPAL
 - **Modalidade:** Pregão - Eletrônico · nº 59/2026
@@ -138,16 +147,6 @@ DOS ÓRGÃOS OU ENTIDADES DOS ENTES CONSORCIADOS, EM ATENDIMENTO AS NECESSIDADES
 - **Casou com:** software, saas, educac
 - **PNCP:** https://pncp.gov.br/app/editais/75741348000139/2026/160
 
-### ⚪ Aderência forte · fora do prazo — MUNICIPIO DE PATO BRANCO (Pato Branco/PR)
-- **Objeto:** Contratacao da empresa Editora FTD S.A. para o fornecimento e a implementacao do SIM Sistema de Ensino  destinado ao atendimento das necessidades pedagogicas da Rede Municipal de Ensino de Pato Branco  abrangendo materiais didatico pedagogicos para estudantes e professores  materiais complementares  livros de literatura  instrumentos de avaliacao  plataforma educacional  formacao continuada dos profissionais da educacao e consultoria assessoria pedagogica  em atendimento as necessidades da Secretaria de Educacao e Cultura.
-- **Modalidade:** Inexigibilidade · nº 57 | Processo 187/2026
-- **Situação:** Divulgada no PNCP · atualizado em 10/12/2026 10:42
-- **Propostas:** n/d → n/d
-- **Valor estimado:** R$ 4.651.180,00
-- **Casou com:** plataforma educacional
-- **PNCP:** https://pncp.gov.br/app/editais/76995448000154/2026/206
-- **Sistema de origem:**  
-
 ### ⚪ Acompanhamento — CONSORCIO PUBLICO INTERMUNICIPAL DE SAUDE DO NORTE PIONEIRO (Jacarezinho/PR)
 - **Objeto:** Registro de preços com fornecimento de materiais e mão de obra para futura e eventual contratação de serviços de engenharia não contínuos, Consistentes em pequenos reparos, manutenções, adaptações e correções em unidades da Secretaria de Educação e da Secretaria de Saúde, em diversos próprios públicos dos entes consorciados, referendados e não consorciados vinculados ao CISNORPI.
 - **Modalidade:** Pregão - Eletrônico · nº 1/2026 · SRP (ata de registro de preços)
@@ -156,31 +155,3 @@ DOS ÓRGÃOS OU ENTIDADES DOS ENTES CONSORCIADOS, EM ATENDIMENTO AS NECESSIDADES
 - **Valor estimado:** R$ 233.453.908,69
 - **Casou com:** vigilância de consórcio
 - **PNCP:** https://pncp.gov.br/app/editais/00476612000155/2026/232
-
-### ⚪ Acompanhamento — MUNICIPIO DE ALTO PIQUIRI (Alto Piquiri/PR)
-- **Objeto:** Contratação de empresa especializada para prestação de serviços de assessoria, consultoria, orientação técnica, capacitação, oficinas presenciais e remotas e acompanhamento das obrigações junto ao Sistema de Informações sobre Orçamentos Públicos em Saúde (SIOPS), Sistema de Informações sobre Orçamentos Públicos em Educação (SIOPE), o Sistema de Informações Contábeis e Fiscais do Setor Público Brasileiro (SICONFI), incluindo a Matriz de Saldos Contábeis (MSC) e as declarações pertinentes, e o Sistema de Análise da Dívida Pública, Operações de Crédito e Garantias da União (SADIPEM).
-- **Modalidade:** Dispensa · nº 49/2026
-- **Situação:** Divulgada no PNCP · atualizado em 09/12/2026 10:30
-- **Propostas:** n/d → n/d
-- **Valor estimado:** R$ 65.400,00
-- **Casou com:** sistema de informac, educac
-- **PNCP:** https://pncp.gov.br/app/editais/76247352000108/2026/126
-
-### ⚪ Acompanhamento — UNIVERSIDADE ESTADUAL DE MARINGA (Maringá/PR)
-- **Objeto:** Assinatura de Software PLAXIS 3D WorkSuite Acdemic Select Sub, PLAXIS 2D WorkSuite Academic Select Sub, Open Access License Subscription. Período de subscrição: 17/12/2026 a 16/12/2027.
-- **Modalidade:** Inexigibilidade · nº 302/2026
-- **Situação:** Divulgada no PNCP · atualizado em 10/12/2026 15:10
-- **Propostas:** n/d → n/d
-- **Valor estimado:** R$ 12.418,40
-- **Casou com:** software, academic
-- **PNCP:** https://pncp.gov.br/app/editais/79151312000156/2026/956
-
-### ⚪ Acompanhamento — UNIVERSIDADE ESTADUAL DE MARINGA (Maringá/PR)
-- **Objeto:** Aquisição de Assinatura de Software PLAXIS 3D WorkSuite Academic Select Sub e PLAXIS 2D WorkSuite Academic Select Sub e Open Access License Subscription
-- **Modalidade:** Inexigibilidade · nº 49190/2026
-- **Situação:** Divulgada no PNCP · atualizado em 11/12/2026 16:11
-- **Propostas:** n/d → n/d
-- **Valor estimado:** R$ 12.418,40
-- **Casou com:** software, academic
-- **PNCP:** https://pncp.gov.br/app/editais/79151312000156/2026/958
-- **Sistema de origem:** http://www.transparencia.pr.gov.br/
