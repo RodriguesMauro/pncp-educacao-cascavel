@@ -1,6 +1,6 @@
-# Monitor Sagres — 15/12/2026 05:14 (Brasília)
+# Monitor Sagres — 17/12/2026 14:02 (Brasília)
 
-UFs: PR · candidatos: 11 · novos: 1 · alterados: 0 · atas CIEDEPAR: 37
+UFs: PR · candidatos: 11 · novos: 2 · alterados: 0 · atas CIEDEPAR: 37
 
 ## Vigilância CIEDEPAR — Pregão Eletrônico 006/2026
 
@@ -71,25 +71,6 @@ DOS ÓRGÃOS OU ENTIDADES DOS ENTES CONSORCIADOS, EM ATENDIMENTO AS NECESSIDADES
 - **Casou com:** gestao educacional
 - **PNCP:** https://pncp.gov.br/app/editais/76416965000121/2025/1
 
-### 🟠 Consórcio — CONSORCIO CONDESCOM - CONSORCIO INTERMUNICIPAL PARA O DESENVOLVIMENTO DOS MUNICIPIOS DA REGIAO DE CAMPO MOURAO (Campo Mourão/PR)
-- **Objeto:** REGISTRO DE PREÇOS VISANDO A AQUISIÇÃO DE SOLUÇÕES EDUCACIONAIS, SOB DEMANDA, PARA SUPRIR AS NECESSIDADES DA REDE PÚBLICA DE ENSINO DOS MUNICÍPIOS QUE INTEGRAM O CONSORCIO INTERMUNICIPAL PARA O DESENVOLVIMENTO DOS MUNICÍPIOS DA REGIÃO DE CAMPO MOURÃO
-- **Modalidade:** Pregão - Eletrônico · nº 16/2026 · SRP (ata de registro de preços)
-- **Situação:** Divulgada no PNCP · atualizado em 02/12/2026 16:21
-- **Propostas:** 01/12/2026 17:00 → 15/12/2026 08:15  ✅ ABERTAS
-- **Valor estimado:** R$ 140.488.216,83
-- **Casou com:** vigilância de consórcio
-- **PNCP:** https://pncp.gov.br/app/editais/13133982000131/2026/18
-- **Sistema de origem:** https://bllcompras.com/Process/ProcessView?param1=[gkz]C8uenoHYAmfLveXhODwDmLFV3CExj5TPdhbVY4rNilCOQJTVILgoR4hrkK0Eyyy_zV2GF2e4agfMewY1kzjMFCSSVwq3TPG6fjfPgSgNodU=
-
-### 🟠 Consórcio — CIEDEPAR - CONSORCIO INTERMUNICIPAL DE EDUCACAO E ENSINO DO PARANA (Curitiba/PR)
-- **Objeto:** Aquisição de vestuário padronizado de uso escolar, meias escolares e calçados padronizados, destinados ao atendimento dos alunos das redes públicas de ensino dos municípios consorciados ao CIEDEPAR, observando critérios de qualidade, durabilidade, conforto, segurança e adequação ao uso contínuo em ambiente educacional, visando atender às necessidades desta instituição e dos municípios consorciados
-- **Modalidade:** Pregão - Eletrônico · nº 5/2026 · SRP (ata de registro de preços)
-- **Situação:** Divulgada no PNCP · atualizado em 03/12/2026 17:54
-- **Propostas:** 12/11/2026 08:30 → 16/12/2026 09:00  ✅ ABERTAS
-- **Valor estimado:** R$ 152.901.790,00
-- **Casou com:** vigilância de consórcio
-- **PNCP:** https://pncp.gov.br/app/editais/37584276000174/2026/10
-
 ### 🟠 Consórcio — CIEDEPAR - CONSORCIO INTERMUNICIPAL DE EDUCACAO E ENSINO DO PARANA (Curitiba/PR)
 - **Objeto:** Registro de preços para futura e eventual aquisição de equipamentos de informática e afins, destinados às gestões municipais, inclusive às redes públicas municipais de ensino dos municípios usuários da Ata de Registro de Preços do CIEDEPAR, conforme as especificações, os quantitativos e as condições estabelecidas no Termo de Referência e em seus anexos.
 - **Modalidade:** Pregão - Eletrônico · nº 8/2026 · SRP (ata de registro de preços)
@@ -128,6 +109,16 @@ DOS ÓRGÃOS OU ENTIDADES DOS ENTES CONSORCIADOS, EM ATENDIMENTO AS NECESSIDADES
 - **Casou com:** vigilância de consórcio
 - **PNCP:** https://pncp.gov.br/app/editais/37584276000174/2026/15
 
+### 🟡 Aberta · aderência média — CONSELHO REGIONAL DE EDUCACAO FISICA DA 9 REGIAO - ESTADO DO PARANA (Curitiba/PR)
+- **Objeto:** Aquisição de licença de software de videoconferência, pelo período de 36 (trinta e seis) meses, para realização de reuniões institucionais, plenárias, comissões e eventos virtuais do CONSELHO REGIONAL DE EDUCAÇÃO FÍSICA DA 9ª REGIÃO – ESTADO DO PARANÁ (CREF9/PR), incluindo disponibilização, ativação, atualizações e suporte técnico, conforme condições, exigências e quantitativos estabelecidos no TR.
+- **Modalidade:** Dispensa · nº 8/2027
+- **Situação:** Divulgada no PNCP · atualizado em 16/12/2026 17:31
+- **Propostas:** 17/12/2026 09:00 → 22/12/2026 09:00  ✅ ABERTAS
+- **Valor estimado:** R$ 5.615,40
+- **Casou com:** software, educac
+- **PNCP:** https://pncp.gov.br/app/editais/04485030000196/2027/7
+- **Sistema de origem:** https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=92792506000082027
+
 ### 🟡 Aberta · aderência média — MUNICIPIO DE VITORINO (Vitorino/PR)
 - **Objeto:** CONTRATAÇÃO DE SOLUÇÃO TECNOLÓGICA DE CONTROLE DE ACESSO E FREQUÊNCIA ESCOLAR COM VALIDAÇÃO BIOMÉTRICA PARA ATENDIMENTO DAS 05 (CINCO) UNIDADES ESCOLARES DA REDE MUNICIPAL
 - **Modalidade:** Pregão - Eletrônico · nº 59/2026
@@ -146,6 +137,15 @@ DOS ÓRGÃOS OU ENTIDADES DOS ENTES CONSORCIADOS, EM ATENDIMENTO AS NECESSIDADES
 - **Valor estimado:** R$ 241.380,21
 - **Casou com:** software, saas, educac
 - **PNCP:** https://pncp.gov.br/app/editais/75741348000139/2026/160
+
+### ⚪ Aderência forte · fora do prazo — MUNICIPIO DE NOSSA SENHORA DAS GRACAS (Nossa Senhora das Graças/PR)
+- **Objeto:** Contratação de empresa especializada para prestação de serviços de treinamento e aperfeiçoamento de pessoal, mediante a inscrição de 02 (dois) servidores no evento “Imersão Foz 2027 – Financiamento da Educação Básica Pública”, na modalidade presencial, a ser realizado nos dias 18 e 19 de fevereiro de 2027, no Município de Foz do Iguaçu, Estado do Paraná, com carga horária de 12 (doze) horas, visando à capacitação dos servidores quanto às regras do Fundeb para o exercício de 2027, à captação, aplicação e prestação de contas dos recursos destinados à educação básica pública, à educação em tempo 
+- **Modalidade:** Inexigibilidade · nº 33/2026
+- **Situação:** Divulgada no PNCP · atualizado em 15/12/2026 16:04
+- **Propostas:** n/d → n/d
+- **Valor estimado:** R$ 1.600,00
+- **Casou com:** gestao educacional
+- **PNCP:** https://pncp.gov.br/app/editais/76970300000165/2026/106
 
 ### ⚪ Acompanhamento — CONSORCIO PUBLICO INTERMUNICIPAL DE SAUDE DO NORTE PIONEIRO (Jacarezinho/PR)
 - **Objeto:** Registro de preços com fornecimento de materiais e mão de obra para futura e eventual contratação de serviços de engenharia não contínuos, Consistentes em pequenos reparos, manutenções, adaptações e correções em unidades da Secretaria de Educação e da Secretaria de Saúde, em diversos próprios públicos dos entes consorciados, referendados e não consorciados vinculados ao CISNORPI.
