@@ -1,6 +1,6 @@
-# Monitor Sagres — 17/12/2026 14:02 (Brasília)
+# Monitor Sagres — 18/12/2026 13:35 (Brasília)
 
-UFs: PR · candidatos: 11 · novos: 2 · alterados: 0 · atas CIEDEPAR: 37
+UFs: PR · candidatos: 10 · novos: 1 · alterados: 0 · atas CIEDEPAR: 37
 
 ## Vigilância CIEDEPAR — Pregão Eletrônico 006/2026
 
@@ -53,15 +53,6 @@ DOS ÓRGÃOS OU ENTIDADES DOS ENTES CONSORCIADOS, EM ATENDIMENTO AS NECESSIDADES
 
 ## Oportunidades
 
-### 🔴 Aberta · aderência forte — MUNICIPIO DE MATELANDIA (Matelândia/PR)
-- **Objeto:** AQUISIÇÃO DE “SISTEMA DE ENSINO”, COMPOSTO POR MATERIAIS DIDÁTICOS E PEDAGÓGICOS IMPRESSOS PARA ESTUDANTES E PROFESSORES, ASSESSORIA PEDAGÓGICA PRESENCIAL E/OU A DISTÂNCIA, PLATAFORMA EDUCACIONAL E SISTEMA DE AVALIAÇÃO PARA AS ESCOLAS MUNICIPAIS DA REDE PÚBLICA MUNICIPAL DE ENSINO, PARA O ANO LETIVO DE 2027, EM ATENDIMENTO A SECRETARIA MUNICIPAL DE EDUCAÇÃO E CULTURA.
-- **Modalidade:** Pregão - Eletrônico · nº 71/2026
-- **Situação:** Divulgada no PNCP · atualizado em 04/12/2026 10:49
-- **Propostas:** 04/12/2026 17:30 → 18/12/2026 08:00  ✅ ABERTAS
-- **Valor estimado:** R$ 956.929,25
-- **Casou com:** plataforma educacional
-- **PNCP:** https://pncp.gov.br/app/editais/76206465000165/2026/186
-
 ### 🔴 Aberta · aderência forte — SECRETARIA DE ESTADO DA EDUCACAO E DO ESPORTE (Curitiba/PR)
 - **Objeto:** Credenciamento para contratação por resultado de edital de credenciamento, pessoas jurídicas de direito privado especializadas na prestação de serviços de gestão educacional e implementação de ações e estratégias que contribuam para melhorar o processo de ensino e aprendizagem dos alunos das instituições de ensino estaduais, autorizados pela Secretaria de Estado da Educação do Paraná - SEED.
 - **Modalidade:** Credenciamento · nº 1/2025
@@ -70,15 +61,6 @@ DOS ÓRGÃOS OU ENTIDADES DOS ENTES CONSORCIADOS, EM ATENDIMENTO AS NECESSIDADES
 - **Valor estimado:** R$ 0,00
 - **Casou com:** gestao educacional
 - **PNCP:** https://pncp.gov.br/app/editais/76416965000121/2025/1
-
-### 🟠 Consórcio — CIEDEPAR - CONSORCIO INTERMUNICIPAL DE EDUCACAO E ENSINO DO PARANA (Curitiba/PR)
-- **Objeto:** Registro de preços para futura e eventual aquisição de equipamentos de informática e afins, destinados às gestões municipais, inclusive às redes públicas municipais de ensino dos municípios usuários da Ata de Registro de Preços do CIEDEPAR, conforme as especificações, os quantitativos e as condições estabelecidas no Termo de Referência e em seus anexos.
-- **Modalidade:** Pregão - Eletrônico · nº 8/2026 · SRP (ata de registro de preços)
-- **Situação:** Divulgada no PNCP · atualizado em 06/12/2026 09:41
-- **Propostas:** 18/12/2026 08:00 → 18/12/2026 08:30  ✅ ABERTAS
-- **Valor estimado:** R$ 22.097.996,00
-- **Casou com:** vigilância de consórcio
-- **PNCP:** https://pncp.gov.br/app/editais/37584276000174/2026/14
 
 ### 🟠 Consórcio — CONSORCIO CONDESCOM - CONSORCIO INTERMUNICIPAL PARA O DESENVOLVIMENTO DOS MUNICIPIOS DA REGIAO DE CAMPO MOURAO (Campo Mourão/PR)
 - **Objeto:** REGISTRO DE PREÇOS PARA FUTURA E EVENTUAL AQUISIÇÃO DE PLAYGROUNDS, BRINQUEDOS E JOGOS PEDAGÓGICOS NECESSÁRIOS AO INTEGRAL FUNCIONAMENTO DAS ATIVIDADES FINALÍSTICAS DOS MUNICÍPIOS QUE INTEGRAM O CONDESCOM
@@ -146,6 +128,15 @@ DOS ÓRGÃOS OU ENTIDADES DOS ENTES CONSORCIADOS, EM ATENDIMENTO AS NECESSIDADES
 - **Valor estimado:** R$ 1.600,00
 - **Casou com:** gestao educacional
 - **PNCP:** https://pncp.gov.br/app/editais/76970300000165/2026/106
+
+### ⚪ Aderência forte · fora do prazo — MUNICIPIO DE TOLEDO (Toledo/PR)
+- **Objeto:** Contratação do palestrante Leomir Ferreira de Araujo, por intermédio da empresa INSTITUTO BEM EDUCAR CONSULTORIA EM GESTÃO EDUCACIONAL LTDA, para realização de 2 (duas) palestras com carga horária de até 2 horas cada, prevista para o dia 25/1/2027, compreendendo a formação continuada para abertura do ano letivo dos servidores da Secretaria da Educação do Município de Toledo-PR. A empresa está inscrita sob o CNPJ 48.859.679/0001-03, localizada em Q SHCS CR, QD 516, BLOCO B, n°69, PAVMTO 1 PARTE B – ASA SUL, Brasília-DF, CEP 70.381-525.
+- **Modalidade:** Inexigibilidade · nº 61/2026
+- **Situação:** Divulgada no PNCP · atualizado em 17/12/2026 09:24
+- **Propostas:** n/d → n/d
+- **Valor estimado:** R$ 32.000,00
+- **Casou com:** gestao educacional
+- **PNCP:** https://pncp.gov.br/app/editais/76205806000188/2026/289
 
 ### ⚪ Acompanhamento — CONSORCIO PUBLICO INTERMUNICIPAL DE SAUDE DO NORTE PIONEIRO (Jacarezinho/PR)
 - **Objeto:** Registro de preços com fornecimento de materiais e mão de obra para futura e eventual contratação de serviços de engenharia não contínuos, Consistentes em pequenos reparos, manutenções, adaptações e correções em unidades da Secretaria de Educação e da Secretaria de Saúde, em diversos próprios públicos dos entes consorciados, referendados e não consorciados vinculados ao CISNORPI.
